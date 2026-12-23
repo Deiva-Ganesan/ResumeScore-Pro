@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private resume files
+uploads/
+resumes/
+*.pdf
+*.docx
+
+# Generated reports
+reports/
+output/
+
+# Logs
+*.log
+
+# Archives
+*.zip
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# AI models
+*.gguf
+models/
